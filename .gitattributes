@@ -1,0 +1,18 @@
+# Runtime / local environment
+.env
+.env.*
+!.env.example
+config.ini
+install.lock
+error_log
+*.log
+
+# Dependencies (reinstall with: composer install)
+/vendor/
+
+# Runtime caches / uploads
+/public/cache/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
